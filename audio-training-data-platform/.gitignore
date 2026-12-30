@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+artifacts/
+.spark-warehouse/
+spark-warehouse/
+.derby/
+.DS_Store

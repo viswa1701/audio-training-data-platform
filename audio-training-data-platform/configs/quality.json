@@ -1,0 +1,11 @@
+{
+  "sample_rate": 16000,
+  "min_duration_s": 0.5,
+  "max_duration_s": 15.0,
+  "min_rms_dbfs": -45.0,
+  "max_clipping_ratio": 0.01,
+  "max_file_bytes": 2000000,
+  "split_seed": "audio-portfolio-v1",
+  "train_percent": 80,
+  "validation_percent": 10
+}

@@ -1,0 +1,38 @@
+{
+  "accepted_audio_seconds": 12.0,
+  "accepted_records": 12,
+  "accepted_sha256": "f2a734116afa83b7c38a30b87cd05719ce1e8c751abcb306bb46abb147452828",
+  "dataset_version": "e96d26df70dd47b3d26659143c8bed48dd07c9f71d18ee41c8205f01ae0efdc5",
+  "input_records": 22,
+  "pipeline_version": "0.1.0",
+  "policy": {
+    "max_clipping_ratio": 0.01,
+    "max_duration_s": 15.0,
+    "max_file_bytes": 2000000,
+    "min_duration_s": 0.5,
+    "min_rms_dbfs": -45.0,
+    "sample_rate": 16000,
+    "split_seed": "audio-portfolio-v1",
+    "train_percent": 80,
+    "validation_percent": 10
+  },
+  "rejected_records": 10,
+  "rejected_sha256": "8f6cac84d8b9af9ba35b21d05b1a2c663196bc4b817d9071e478cbbbfb8d49b3",
+  "rejection_reasons": {
+    "conflicting_duplicate_labels": 2,
+    "duplicate_audio": 1,
+    "duration_out_of_range": 1,
+    "excessive_clipping": 1,
+    "license_not_allowlisted": 1,
+    "low_signal_level": 1,
+    "missing_audio": 1,
+    "unexpected_sample_rate": 1,
+    "unreadable_audio": 1
+  },
+  "schema_version": 1,
+  "splits": {
+    "test": 2,
+    "train": 9,
+    "validation": 1
+  }
+}

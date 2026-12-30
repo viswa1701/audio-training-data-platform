@@ -1,0 +1,22 @@
+{"audio_path": "audio/valid_00.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_00", "speaker_id": "synthetic_speaker_00", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_01.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_01", "speaker_id": "synthetic_speaker_01", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_02.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_02", "speaker_id": "synthetic_speaker_02", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_03.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_03", "speaker_id": "synthetic_speaker_03", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_04.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_04", "speaker_id": "synthetic_speaker_04", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_05.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_05", "speaker_id": "synthetic_speaker_05", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_06.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_06", "speaker_id": "synthetic_speaker_06", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_07.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_07", "speaker_id": "synthetic_speaker_07", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_08.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_08", "speaker_id": "synthetic_speaker_08", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_09.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_09", "speaker_id": "synthetic_speaker_09", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_10.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_10", "speaker_id": "synthetic_speaker_10", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/valid_11.wav", "language": "en", "license": "CC0-1.0", "record_id": "valid_11", "speaker_id": "synthetic_speaker_11", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/duplicate.wav", "language": "en", "license": "CC0-1.0", "record_id": "z_duplicate", "speaker_id": "synthetic_speaker_00", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/conflict.wav", "language": "en", "license": "CC0-1.0", "record_id": "conflict_a", "speaker_id": "speaker_a", "text": "placeholder A"}
+{"audio_path": "audio/conflict_copy.wav", "language": "en", "license": "CC0-1.0", "record_id": "conflict_b", "speaker_id": "speaker_b", "text": "placeholder B"}
+{"audio_path": "audio/silence.wav", "language": "en", "license": "CC0-1.0", "record_id": "silence", "speaker_id": "quality_fixture", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/clipped.wav", "language": "en", "license": "CC0-1.0", "record_id": "clipped", "speaker_id": "quality_fixture", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/too_short.wav", "language": "en", "license": "CC0-1.0", "record_id": "too_short", "speaker_id": "quality_fixture", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/wrong_rate.wav", "language": "en", "license": "CC0-1.0", "record_id": "wrong_rate", "speaker_id": "quality_fixture", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/restricted.wav", "language": "en", "license": "UNKNOWN", "record_id": "restricted", "speaker_id": "quality_fixture", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/corrupt.wav", "language": "en", "license": "CC0-1.0", "record_id": "corrupt", "speaker_id": "quality_fixture", "text": "SYNTHETIC PLACEHOLDER — no speech"}
+{"audio_path": "audio/missing.wav", "language": "en", "license": "CC0-1.0", "record_id": "missing", "speaker_id": "quality_fixture", "text": "SYNTHETIC PLACEHOLDER — no speech"}
